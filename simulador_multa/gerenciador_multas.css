@@ -1,0 +1,116 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    padding: 0;
+        margin: 0;
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        --main-font: font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        --main-font: font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        --color-1: #5340ff;
+        --color-2: #1800f3;
+        --color-5: #f0f4f9;
+        --color-3: #6858fd;
+        --color-4: #f4f6f8;
+        --color-fonte: #090b17;
+        --color-fonte-1: #676e8b;
+        --fundo-color: #5340ff;
+        --border-color: #dae2f2;
+    
+        --facebook-ground-color: #F2F4F7;
+        --facebook-button-color: #1877F2;
+        --facebook-btn-color-1: #36A420;
+        --face-color-title: #0866FF;
+}
+
+
+body {
+    font-family: 'Roboto';
+    min-height: 70vh;
+    display: flex;
+    gap: 60px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+ 
+
+   
+.main_title {
+ font-size: 2rem;
+ font-weight: 400;
+}
+
+.multas_container h1 {
+    text-align: center;
+    color: #637bff;
+}
+
+ .multas_container {
+    
+    width: 300px;
+    padding: 10px;
+    box-shadow: 1px 1px 11px rgba(0, 0, 0, 0.103);
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    border-radius: 10px;
+ }
+
+ input {
+     background-color: white;
+    outline: 0;
+    border: 0;
+     border: 2px solid   var(--color-4);
+    padding: 10px;
+  
+    border-radius: 10px;
+ }
+
+ input:focus{
+    border:  2px solid rgb(30, 40, 173);
+ }
+
+ button {
+    color: white;
+    border: 0;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: var(--facebook-button-color);    ;
+    
+    font-size: 14px;
+    font-weight: bolder;
+ }
+
+ button:hover {
+    background-color:  var(--facebook-button-color);    ;
+ }
+
+ .res {
+    text-align: center;
+    margin-bottom: 20px;
+ }  
+
+ .multa {
+    color: red;
+ }
+
+ .certo {
+    color: green;
+ }
+
+ .abaixo {
+    color: orange;
+ }
+
+ .res p {
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+ }
+ 

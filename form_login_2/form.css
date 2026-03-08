@@ -1,0 +1,140 @@
+* {
+    padding: 0;
+    margin: 0;
+    --color-fonte:#0E0E0E;
+    --color-1: #461886ce;
+    --color-2: #7700ff;
+    --color-3: #b700ff;
+    --btn-color: #90C4F9;
+    --input-border:#D3D3D3;
+    
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(90deg, #8433E3, #570DDA);
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.form-container {
+    background-color: white;
+    border-radius: 10px;
+     padding: 10px;
+    width: 23vw;
+  box-shadow: -1px 2px 10px #00000077;
+}
+
+h1 {
+    font-size: 2rem;
+    position: relative;
+   font-weight: 400;
+   
+    padding: 16px;
+    
+}
+
+h1::before{
+    position: absolute;
+        top: 54px;
+        bottom: 0;
+        content: '';
+        height: 5px;
+        width: 31px;
+        background-image: linear-gradient(90deg, #763ED0, #500FD4);
+        border-radius: 5px;
+}
+
+.form {
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+input {
+    font-weight: lighter;
+    font-size: 1rem;
+    color: #0E0E0E;
+    border: 0;
+    outline: 0;
+     padding: 10px;
+     border-bottom: 2px solid var(--input-border);
+
+}
+
+
+input:focus {
+  border-bottom: 2px solid var(--color-2);
+}
+
+span {
+    font-weight: lighter;
+    font-size: 1.2rem;
+    color: #0E0E0E;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    font-weight: lighter;
+    font-size: 1.2rem;
+    padding: 15px;
+    border: 0;
+    cursor: pointer;
+     
+    border-radius: 5px;
+    transition: all .2s ease-in;
+}
+
+button:hover {
+    box-shadow: -1px 2px 5px #00000062;
+}
+
+i {
+    color: white;
+}
+
+
+button:nth-child(1){
+    color: white;
+    background-image: linear-gradient(90deg, #8D55EC, #5670E7);
+}
+
+.twitter_btn {
+    color: white;
+    background-image: linear-gradient(90deg, #54A6F2, #488DCF);
+   
+   
+}
+
+.facebook_btn {
+    color: white;
+    background-image: linear-gradient(90deg, #1B3D76, #2C4E92);
+   
+}
+
+ 
+
+.input_entrada {
+    display: flex;
+    gap: 20px;
+        flex-direction: column;
+        padding-bottom: 20px;
+}
+
+
+.btn-container {
+    display: flex;
+    gap: 25px;
+        flex-direction: column;
+        padding-bottom: 20px;
+}

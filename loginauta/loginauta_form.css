@@ -1,0 +1,139 @@
+* {
+    padding: 0;
+    margin: 0;
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    --main-font: font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    --main-font: font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --color-1: #5340ff;
+    --color-2: #1800f3;
+    --color-5: #f0f4f9;
+    --color-3: #6858fd;
+    --color-4: #f4f6f8;
+    --color-fonte: #090b17;
+    --color-fonte-1: #676e8b;
+    --fundo-color: #5340ff;
+    --border-color: #dae2f2;
+    --border-color-form:#e3e9ed;
+    --form-fundo:#f8fafb;
+}
+
+body {
+    background-color: var(--form-fundo);
+    font-family: 'Roboto' , 'sans serif';
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.form-text-conatiner {
+    background-image: url(tecnologia-na-educação-1920x1000-c-default.webp);
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+    width: 100vw;
+  overflow: hidden;
+  color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+ 
+
+.form-item {
+    box-shadow: 0 5px 20px 0 #0a076e3f;
+    overflow: hidden;
+    min-height: 100vh;
+    padding: 10px;
+    background-color: white;
+    width: 480px;
+ 
+}
+
+.form-input-content {
+    overflow: hidden;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.form-item h1 {
+    color: #336aea;
+    margin-top: 80px;
+    margin-bottom: 60px;
+    padding: 10px;
+    text-align: center;
+}
+
+.form-item h2 {
+    color: #5b5b5b;;
+    font-size: 1.3125rem;
+        font-weight: 600;
+    margin-bottom: 40px;
+    padding: 10px;
+    text-align: center;
+}
+
+.form-input-content input , button {
+    border-radius: 5px;
+    padding: 10px;
+    outline: 0;
+    border: 0;
+}
+
+.form-input-content input {
+    border: 2px solid var(--border-color-form);
+}
+
+.form-input-content input:focus {
+    border: 2px solid var(--color-1);
+}
+
+button {
+    border-radius: 5px;
+    color: white;
+    background-color: #336aea;
+    cursor: pointer;
+    transition: all .2s ease-in;
+}
+
+button:hover {
+    background-color: var(--color-3);
+     
+}
+
+.text-form-info {
+    margin-top: 100px;
+    font-size: 0.98125rem;
+        text-align: center;
+        line-height: 1.75;
+}
+
+.checked-content label{
+    font-size: .75rem;
+        line-height: 1.3125rem;
+}
+
+
+.inicial a {
+    font-size: .8125rem;
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--color-fonte);
+    transition: all .2s ease-in;
+}
+
+.inicial a:hover {
+    color: var(--color-1);
+    transform: scale(1.1);
+}
+
+.inicial {
+    text-align: center;
+}
